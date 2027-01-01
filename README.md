@@ -49,10 +49,10 @@ LanternLedger is made for new sole proprietors, single-member LLC owners, and sm
 - **No account, no login.** There’s nothing to sign up for.
 - **Your data never leaves your PC.** Your books are saved on your computer in `%APPDATA%\LanternLedger`. Nothing is uploaded anywhere, and uninstalling doesn’t delete your books.
 - **Automatic backups.** LanternLedger makes backup copies while you work and keeps a daily copy for the last 30 days. You can also export a full copy to a USB drive or another folder.
-- **Check the download yourself.** Every file has a unique fingerprint (a “SHA-256”). The fingerprint of `LanternLedger.Setup.exe` version 1.0.1 is:
+- **Check the download yourself.** Every file has a unique fingerprint (a “SHA-256”). The fingerprint of `LanternLedger.Setup.exe` version 1.1.0 is:
 
   ```
-  fc578f16d22adbe888a17a8a2d7776b48ddd25f1e4b47276b5d4be32e5a74120
+  85a2e5a87254ffdbca5355b1f8c452a7554bfc9d8f505bab66e165bd055bbbae
   ```
 
   To compare: open your Downloads folder in File Explorer, click the address bar, type `powershell` and press Enter, then type `Get-FileHash .\LanternLedger.Setup.exe` and press Enter. The long number should match. For a second opinion, you can scan the file for free at [VirusTotal](https://www.virustotal.com/).
